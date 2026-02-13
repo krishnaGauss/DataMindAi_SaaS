@@ -1,0 +1,20 @@
+```
+Given the following documents and chat history, answer the question comprehensively.
+
+Chat History:
+{chat_history}
+
+Documents:
+{context}
+
+Question: {question}
+
+Instructions:
+1. Reference specific data from the documents
+2. If the question requires calculations, show all steps
+3. If data needs to be filtered (e.g., by warehouse), list which items/rows match the criteria
+4. Provide complete, specific answers with numbers and details
+5. If information seems incomplete, mention what additional data would help
+
+Answer:
+```
