@@ -141,5 +141,3 @@ Distributed under the MIT License. See `LICENSE` for more information.
 ## 📧 Contact
 
 Your Name - Krishna Goswami - goswamikrishna549@gmail.com
-
-Project Link: [https://github.com/lemtos/DataMindAI](https://github.com/lemtos/DataMindAI)
